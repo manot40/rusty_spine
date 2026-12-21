@@ -30,7 +30,7 @@ pub struct CombinedRenderable {
 }
 
 impl CombinedRenderable {
-    fn empty() -> Self {
+    const fn empty() -> Self {
         Self {
             vertices: Vec::new(),
             uvs: Vec::new(),
@@ -523,7 +523,7 @@ mod test {
 
     use super::*;
 
-    fn drawer() -> CombinedDrawer {
+    const fn drawer() -> CombinedDrawer {
         CombinedDrawer {
             cull_direction: CullDirection::Clockwise,
             premultiplied_alpha: false,
